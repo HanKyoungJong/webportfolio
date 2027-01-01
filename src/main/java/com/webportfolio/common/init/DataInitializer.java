@@ -33,7 +33,7 @@ public class DataInitializer implements CommandLineRunner {
 
             careerRepository.save(new Career(
                     "포스코DX",
-                    "백엔드 개발자",
+                    "백엔드 개발자(프리랜서)",
                     "이전 경력",
                     "ECM 문서 권한 관리 기능과 웹·API 개발 및 운영, Java 11에서 17로 마이그레이션"
             ));
@@ -77,7 +77,11 @@ public class DataInitializer implements CommandLineRunner {
                     "AICE AI 자격인증 플랫폼 개발 및 운영",
                     "kt ds",
                     """
-                    AI 자격시험 접수와 온라인 교육 상품 구매를 위한 Spring Boot API 및 Vue.js 사용자·관리자 화면 개발
+                    AI 자격시험 접수와 온라인 교육 상품 구매를 위한 Java·Spring Boot API 개발 및 운영
+                    Vue.js 기반 사용자·관리자 화면 개발
+                    API 중복 호출 방지 및 서비스 장애 원인 분석·개선
+                    Azure AKS와 AWS EKS에서 서비스 운영
+                    GitHub Actions와 Argo CD를 활용한 배포 및 운영
                     AICE Basic 오프라인 시험의 일정 등록, 시험장·시간 선택, 접수확인서 출력 기능 확장
                     제휴학교 문의 및 신청서 첨부 기능 개발, 학교별 할인 기간과 회원별 사용 한도 관리 기능 구현
                     시험과 강의를 함께 구매해도 주문당 한 번만 할인을 차감하고, 전체 취소 시 사용 횟수를 복원하도록 구현
@@ -87,6 +91,10 @@ public class DataInitializer implements CommandLineRunner {
                     """
                     Java 17
                     Spring Boot 3.3
+                    Azure AKS
+                    AWS EKS
+                    GitHub Actions
+                    Argo CD
                     JPA
                     QueryDSL
                     PostgreSQL
@@ -107,7 +115,7 @@ public class DataInitializer implements CommandLineRunner {
             // =========================================================
 
             projectRepository.save(new Project(
-                    "AICE Global 글로벌 교육 및 자격인증 플랫폼 개발",
+                    "AICE Global 교육 및 자격인증 서비스 개발·API 연동",
                     "kt ds",
                     """
                     해외 학습자를 위한 회원정보 관리 API와 프로필·온라인 학습·시험 결과 화면 개발
@@ -141,8 +149,8 @@ public class DataInitializer implements CommandLineRunner {
                     "AICE 플랫폼 보안 강화 및 인증 시스템 개선",
                     "kt ds",
                     """
-                    사용자 포털과 관리자 시스템의 API 호출 경로를 분석하고 Spring Security 기반 접근 권한 개선
-                    OAuth 2.0·JWT 기반 로그인 및 토큰 갱신 처리 개선과 Redis 기반 세션 검증 로직 개발
+                    사용자 포털과 관리자 시스템의 API 호출 경로 및 보안 취약점 분석, Spring Security 접근 권한 설정 개선
+                    OAuth 2.0·JWT 기반 로그인·토큰 갱신 처리와 Redis 기반 세션 검증 로직 개선
                     로그인 상태 유지, 중복 로그인, 로그아웃에 따른 API 동작을 로컬에서 회귀 테스트
                     사용자·관리자 화면의 빌드 산출물과 컨테이너 시작 로그에 민감한 설정값이 남지 않도록 구성 개선
                     개인정보 마스킹이 시험 접수·결제 등 외부 연동에 미치는 영향 분석 및 관리자 비밀번호 초기화 절차 개선안 수립
